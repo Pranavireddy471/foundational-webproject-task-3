@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Web Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Interactive Web Project</h1>
+<nav>
+<a href="#quiz">Quiz</a>
+<a href="#api">Joke Generator</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- QUIZ SECTION -->
+<section id="quiz">
+<h2>JavaScript Quiz</h2>
+
+<div id="question">Question text</div>
+
+<div id="options"></div>
+
+<button id="nextBtn">Next</button>
+
+<p id="result"></p>
+
+<button id="restartBtn" style="display:none;">Restart Quiz</button>
+</section>
+
+<!-- API SECTION -->
+<section id="api">
+<h2>Random Joke Generator</h2>
+
+<p id="joke">Click the button to get a joke.</p>
+
+<button onclick="getJoke()">Get Joke</button>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
